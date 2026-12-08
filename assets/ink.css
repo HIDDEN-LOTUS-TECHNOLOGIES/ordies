@@ -36,6 +36,7 @@ dialog::backdrop{background:#000c}.dlg{display:grid;grid-template-columns:1fr 1f
 .btn{color:var(--acc)!important;border-color:var(--acc)!important;display:inline-block;font:700 .8rem var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:.6rem .9rem;border:1px solid var(--fg);margin:.75rem .5rem 0 0;background:none;color:var(--fg);cursor:pointer}
 .more{display:block;margin:2rem auto}
 footer{border-top:1px solid var(--line);margin-top:5rem;padding:2rem 0;color:var(--mut);font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
+footer a[href="https://ordinals.com"]{text-decoration:underline}
 .cur{color:var(--acc)}.cards,.grid{border-top:2px solid var(--blue);padding-top:1rem}input,select{text-transform:uppercase}
 
 .item,button{text-transform:uppercase}
