@@ -7,7 +7,7 @@ a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}h1,h2,
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 1.5rem}
 header{display:flex;justify-content:space-between;align-items:center;padding:1.5rem 0;border-bottom:1px solid var(--line)}
-.mark{display:flex;gap:.75rem;align-items:center}.mark img{width:34px;height:34px}
+.mark{display:flex;gap:.75rem;align-items:center}.mark img{width:34px;height:34px;image-rendering:pixelated}
 .sys,.mark span{font:700 .75rem/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--mut)}
 .mark b{color:var(--fg)}.mark em{font-style:normal;color:var(--acc)}
 .pips{display:flex;gap:4px}.pips i{width:6px;height:6px;border-radius:50%;display:block}
